@@ -6,7 +6,7 @@ Download the latest version from [Releases](https://github.com/Ainnox/MHWierdsBu
 
 ## Windows
 
-Download the `.exe` and run it. The app is not signed, so Windows SmartScreen warns: choose "More info", then "Run anyway".
+Download the `.exe` and run it. The setup lets you choose the folder. The app is not signed, so Windows SmartScreen warns: choose "More info", then "Run anyway".
 
 ## Linux
 
